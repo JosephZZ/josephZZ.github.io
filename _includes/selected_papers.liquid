@@ -1,3 +1,53 @@
-<div class="publications">
-  {% bibliography --group_by none --query @*[selected=true]* %}
+<ul class="nav nav-pills flex-wrap mb-4" id="research-topics" role="tablist" aria-label="Research directions">
+  <li class="nav-item" role="presentation">
+    <button class="btn nav-link active" id="intelligence-tab" data-toggle="pill" data-target="#intelligence" type="button" role="tab" aria-controls="intelligence" aria-selected="true">
+      Intelligence
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="btn nav-link" id="morality-tab" data-toggle="pill" data-target="#morality" type="button" role="tab" aria-controls="morality" aria-selected="false">
+      Morality
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="btn nav-link" id="consciousness-tab" data-toggle="pill" data-target="#consciousness" type="button" role="tab" aria-controls="consciousness" aria-selected="false">
+      Consciousness
+    </button>
+  </li>
+</ul>
+
+<div class="tab-content publications">
+  <section class="tab-pane active" id="intelligence" role="tabpanel" aria-labelledby="intelligence-tab" tabindex="0">
+    <h3>Learning</h3>
+    {% bibliography --group_by none --query @*[key=wu2026sft||key=zhou2026esr] %}
+
+    <h3>Understanding</h3>
+    {% bibliography --group_by none --query @*[key=zhou2025scicrafter] %}
+    <p>
+      <a href="https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/">Understanding the Riemann Hypothesis</a>
+    </p>
+  </section>
+
+  <section class="tab-pane" id="morality" role="tabpanel" aria-labelledby="morality-tab" tabindex="0">
+    <h3>AI for Morality</h3>
+    {% bibliography --group_by none --query @*[key=zhou2025moralevolution||key=zhou2025fairness||key=he2026credibility] %}
+
+    <h3>Morality of AI (Alignment)</h3>
+    {% bibliography --group_by none --query @*[key=zhou2023aligner||key=zhou2026rolesafety] %}
+
+    <h3>Morality for AI</h3>
+    {% bibliography --group_by none --query @*[key=zhou2025consciousness] %}
+  </section>
+
+  <section class="tab-pane" id="consciousness" role="tabpanel" aria-labelledby="consciousness-tab" tabindex="0">
+    {% bibliography --group_by none --query @*[key=zhou2026whynocon] %}
+    <p class="text-muted">In revision process, not released yet</p>
+  </section>
 </div>
+
+<noscript>
+  <style>
+    #research-topics { display: none; }
+    #research-topics + .tab-content > .tab-pane { display: block; }
+  </style>
+</noscript>
