@@ -30,7 +30,7 @@ Before starting my PhD, I was a co-founding partner at [VoxelCloud Inc.](https:/
 
 I received my B.S. in Computer Science from UCLA (2012--2017), with double minors in Cognitive Science and Philosophy.
 
-My research on **intelligence**, **morality**, and **consciousness** starts with a question: what abstractions make complex phenomena understandable? In my PhD thesis, I use generation both as a method and as evidence. To study understanding, I ask which objects, rules, or concepts let us reconstruct a world or make a formal proof intelligible to a reader. To study morality, I use simulations and experiments with language models to ask who counts as ‘us,’ how that boundary shapes cooperation, and how AI systems weigh whose interests to serve. I also study what would make consciousness possible in AI architectures. See my [academic works](/academic-work/).
+My research on **intelligence**, **morality**, and **consciousness** starts with a question: what abstractions make complex phenomena understandable? In my PhD thesis, I use generation both as a method and as evidence. To study understanding, I ask which objects, rules, or concepts let us reconstruct a world or make a formal proof intelligible to a reader. To study morality, I use simulations and experiments with language models to ask who counts as ‘us,’ how that boundary shapes cooperation, and how AI systems weigh whose interests to serve. I also study what would make consciousness possible in AI architectures.
 
 I’m open to collaborating with anyone who can conduct independent research and think I could help with their work.
 
