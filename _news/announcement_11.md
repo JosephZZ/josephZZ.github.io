@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Project site online: "Who Do LLMs Care About? A Care Axis That Steers Their Decisions." See the [project site](https://josephzz.github.io/The-Care-Axis-in-LLMs/). Paper to be released.
+Project site online: "Notice, Weigh, Act: How LLM Agents Decide Whose Harm Counts." See the [project site](https://josephzz.github.io/The-Care-Axis-in-LLMs/). Paper to be released.
