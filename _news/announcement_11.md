@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Work released: "Notice, Weigh, Act: How LLM Agents Decide Whose Harm Counts." [Project site](https://josephzz.github.io/How-LLMs-Count-Harms/). Paper to be released.
+Work released: "Notice, Weigh, Act: How LLM Agents Decide Whose Harm Counts." [Project site](https://josephzz.github.io/The-Care-Axis-in-LLMs/). Paper to be released.
