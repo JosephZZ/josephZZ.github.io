@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Work released: "Understanding the Riemann Hypothesis Proof via Recursive Concept Naming," which translates the Lean proof of the Riemann Hypothesis into human-readable mathematics. [Project site](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/) · [Code](https://github.com/JosephZZ/Lean-Proofs-To-Math). Paper to be released.
+Paper released on arXiv: "[Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis](https://arxiv.org/abs/2612.13303)," which compresses the Lean proof of the Riemann Hypothesis into a Proof Roadmap and a Proof Breakdown in human mathematical language. [Project site](https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/) · [Code](https://github.com/JosephZZ/Lean-Proofs-To-Math).
