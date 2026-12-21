@@ -396,7 +396,7 @@ ninja.data = [{
           section: "News",},{id: "news-work-released-notice-weigh-act-how-llm-agents-decide-whose-harm-counts-project-site-paper-to-be-released",
           title: 'Work released: “Notice, Weigh, Act: How LLM Agents Decide Whose Harm Counts.” Project...',
           description: "",
-          section: "News",},{id: "news-paper-accepted-at-aaai-2027-ai-for-social-impact-track-fair-alloc-a-trajectory-level-audit-of-fairness-in-feedback-driven-llm-multi-agent-allocation-systems-camera-ready-in-preparation",
+          section: "News",},{id: "news-paper-accepted-at-aaai-2027-ai-for-social-impact-track-fair-alloc-a-trajectory-level-audit-of-fairness-in-feedback-driven-llm-multi-agent-allocation-systems-i-am-the-corresponding-author-camera-ready-in-preparation",
           title: 'Paper accepted at AAAI 2027 (AI for Social Impact Track): “FAIR-ALLOC: A Trajectory-Level...',
           description: "",
           section: "News",},{id: "news-i-graduated-with-my-phd-from-ucla-my-dissertation-understanding-world-and-moral-dynamics-through-abstraction-and-generation-is-now-available-on-proquest",
